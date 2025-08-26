@@ -1,0 +1,22 @@
+{
+  "withExclusionPaths": [
+      {
+        "source": "/home/user/DemoFolder",
+        "dest": "/home/user/Backup/DemoFolder",
+        "exclusionFilename": "exclude/generic.list"
+      }
+  ],
+  "withGitPaths": [
+      {
+        "source": "",
+        "dest": ""
+      }
+  ],
+  "withAbsolutePaths": [
+      {
+        "source": "",
+        "dest": "",
+        "excludePath": ""
+      }
+    ]
+}
